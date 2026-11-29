@@ -1,0 +1,11 @@
+year,lab,items,amount_bdt,amount_type,date_or_reference,evidence_code
+2023,Computer Lab (upgrade + new),Computer lab upgrade / PCs,4064000,approved budget,Proposal 01-08-2023; forwarded to Purchase Committee 31-08/02-09-2023,E8-4.8a
+2025,All ICE labs,New lab equipment requisition (9 lines),3247678,requested,Requisition 06-12-2025; Techshop quotations 27-08-2025,E8-4.8b
+2026,Microprocessor and Embedded System Lab (303),"8086 kits, Jetson Nano, Arduino UNO R4, ESP32, RPi 5, UPS, tools",938635,approved,Approved Mar-2026,E8-4.8c
+2026,Computer Lab (302),"UPS, keyboards, mice, SSDs, blower",51500,approved,Approved Mar-2026,E8-4.8c
+2026,Electrical Circuit Lab (305),"Trainer boards, multimeters, DC supplies, oscilloscopes, components",1372624,approved,Approved Mar-2026,E8-4.8c
+2026,Telecommunication Lab (203),"Telecom trainers, digital oscilloscopes, probes",217800,approved,Approved Mar-2026,E8-4.8c
+2026,Robotics and Mechatronics Lab (shared with RME),"Components, sensors, motors, power/tools, microcontrollers",558219,approved,Approved Mar-2026 (RME department budget),E8-4.8c
+2026,WO-25586 Techshop Bangladesh (302/303/305/Robotics),Lab equipment and accessories,2031480,work order (paid 1813385),Delivered 15-06-2026; GRN 13-09-2026,E8-4.8c
+2026,WO-25684 Particles Bangladesh (203/305/Robotics),"3 telecom trainers, 12 oscilloscopes, 5 DC supplies, 8 dust sensors",1500000,work order,WO 02-06-2026; delivered 18-08-2026; GRN 13-09-2026,E8-4.8c
+2026,Robotics and Mechatronics Lab,"LFR kits, 6-DOF robotic arms, servos, batteries",52590,quotation/delivered,Request 13-09-2026; delivered 27-09-2026,E8-4.8c

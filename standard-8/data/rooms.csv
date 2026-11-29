@@ -1,0 +1,13 @@
+room,type,name,length_ft,width_ft,area_sqft_room_sheet,area_sqft_2026_lab_form,student_chairs,pcs,projector,ac,fans,whiteboard
+402,Classroom,Classroom 402,35.75,20.5,732,,58,1,1,2,6,1
+403,Classroom,Classroom 403,35.75,20.5,732,,56,1,1,2,6,1
+404,Classroom,Classroom 404,33.75,21.5,725,,62,1,1,2,6,1
+407,Classroom,Classroom 407,36,17.5,630,,47,1,1,2,6,1
+302,Lab,Computer Laboratory 1,28,16,448,459,25,26,0,2,4,0
+303,Lab,Microprocessor and Embedded System Laboratory,23,16,368,391,17,4,1,1,4,1
+304,Lab,Computer Laboratory 2,32,23,736,,30,31,1,2,5,1
+305,Lab,Electrical Circuit Laboratory,28,16,448,540,22,1,1,1,6,1
+203,Lab,Communication / Telecommunication Laboratory,23,16,368,768,20,0,1,1,4,1
+204,Lab,Robotics Laboratory,23.25,23,534.75,510,25,0,0,1,4,1
+205,Lab,Robotics and Mechatronics Laboratory (multipurpose),29.75,25.5,758.62,,40,7,1,2,8,1
+202,Lab,Capstone Laboratory,32,23,736,,,,,,,
