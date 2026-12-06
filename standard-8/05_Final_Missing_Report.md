@@ -7,18 +7,6 @@
 
 ---
 
-## Result of checking the "Standard 08" folder
-
-| Files | Result |
-|---|---|
-| 13 PDFs (budget, Finance Committee, fire safety, CCTV, weapons policy, halls) | **Already in evidence.** Byte-for-byte identical copies, renamed. |
-| Annexure 2.8.1.B, Classroom and laboratory sizes (.docx) | **New file, same data.** The editable source of E8-1.3. Added to evidence as **E8-1.3e**. |
-| Fire Evacuation Plan (.docx, 16 MB) | Over the download limit. Exactly the same size as E8-3.1b2 (16,109,515 bytes), so almost certainly the same file, already linked in the index. |
-
-**Conclusion:** the folder adds **no new evidence**, so the missing list below is unchanged.
-
----
-
 ## Final status
 
 | Criterion | Weight | Items | Have | Partial | Missing |
