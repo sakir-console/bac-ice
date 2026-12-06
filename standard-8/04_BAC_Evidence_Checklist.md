@@ -11,7 +11,7 @@
 - **MISSING**: no document yet.
 
 
-> **Updated 6 Dec 2026:** more evidence was found in the "Criteria 1 and 4" Drive folder (library weeding policy, DIU Maintenance Policy with staff list, lab usage and procurement policies). The current status is **10 have / 8 partial / 3 missing**. See `05_Final_Missing_Report.md`, which replaces the counts below.
+> **Updated 6 Dec 2026:** more evidence was found in the "Criteria 1 and 4" and "Criteria 2 update" Drive folders (library weeding policy, DIU Maintenance Policy with staff list, lab usage and procurement policies, Accounts Manual, lab safety plan). The current status is **11 have / 8 partial / 2 missing**. See `05_Final_Missing_Report.md`, which replaces the counts below.
 
 ---
 
