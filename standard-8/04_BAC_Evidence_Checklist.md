@@ -10,6 +10,9 @@
 - **PARTIAL**: some evidence exists but does not fully cover the item.
 - **MISSING**: no document yet.
 
+
+> **Updated 6 Dec 2026:** more evidence was found in the "Criteria 1 and 4" Drive folder (library weeding policy, DIU Maintenance Policy with staff list, lab usage and procurement policies). The current status is **10 have / 8 partial / 3 missing**. See `05_Final_Missing_Report.md`, which replaces the counts below.
+
 ---
 
 ## Summary

@@ -32,13 +32,13 @@ The same data is in `data/evidence_map.csv`.
 |---|---|---|---|---|---|
 | E8-2.1 | Criterion 5 SAR (library modernisation 5.1.3, Koha/DSpace/MyAthens) | Available | *NOT IN REPO (over 10 MB; Drive only)* | [open](https://drive.google.com/file/d/1xd0uaAR06slzR--TUN7zbZYu6a6-6DrL/view?usp=drivesdk) | Textile-format C5 report with annexures |
 | E8-2.10 | ICE book requisitions & purchase approvals 2023-2026 | MISSING - to collect | — | — |  |
-| E8-2.11 | Library collection development & weeding policy | MISSING - to collect | — | — |  |
 | E8-2.2 | Library staff list with qualifications and training | MISSING - to collect | — | — |  |
 | E8-2.3 | Central Library floor plan, space, seating, photos | Available | [01 - 5.1.1 Central Library - Floor Plan, Space Measurement, Seating Arrangement and Photographs.pdf](evidence/8-2_Library/E8-2.3%20-%2001%20-%205.1.1%20Central%20Library%20-%20Floor%20Plan%2C%20Space%20Measurement%2C%20Seating%20Arrangement%20and%20Photographs.pdf) | [open](https://drive.google.com/file/d/1xSvtDQnZc__0664_x6CkmqIBaTh1QbMb/view?usp=drivesdk) | Scanned |
 | E8-2.4 | Number of library PCs / e-library workstations | MISSING - to collect | — | — |  |
 | E8-2.5 | E-resources: IEEE, EBSCO, LiCoB subscriptions | Available | [03 - 5.1.3 Electronic Resources - IEEE, EBSCO and LiCoB Subscription Confirmations.pdf](evidence/8-2_Library/E8-2.5%20-%2003%20-%205.1.3%20Electronic%20Resources%20-%20IEEE%2C%20EBSCO%20and%20LiCoB%20Subscription%20Confirmations.pdf) | [open](https://drive.google.com/file/d/1nJ_H1zpiH4B6OGbMzXc6dKdTjZnybmKh/view?usp=drivesdk) |  |
 | E8-2.8 | Koha usage report for ICE students (Table 5.1.2) | MISSING - to collect | — | — |  |
 | E8-2.9 | Book Selection Committee, librarian empowerment, purchase committees, library budgets | Available | [02 - 5.1.2 Book Selection Committee, Librarian Financial Empowerment, Purchase Committees and Library Budgets.pdf](evidence/8-2_Library/E8-2.9%20-%2002%20-%205.1.2%20Book%20Selection%20Committee%2C%20Librarian%20Financial%20Empowerment%2C%20Purchase%20Committees%20and%20Library%20Budgets.pdf) | [open](https://drive.google.com/file/d/1JnpQfc92tA7w4k0UQ6IF4oC-Bx-SaijB/view?usp=drivesdk) | Also E8-2.10 |
+| E8-2.11 | Policy on weeding and maintenance of library services (v1.0, 24 Dec 2024) | Available | [E8-2.11 - Policy on Weeding and Maintenance of Library Services (24 Dec 2024).pdf](evidence/8-2_Library/E8-2.11%20-%20Policy%20on%20Weeding%20and%20Maintenance%20of%20Library%20Services%20%2824%20Dec%202024%29.pdf) | [open](https://drive.google.com/file/d/1k0V53PgtH-9C4q9sVvlrMu8MPTFLf7Lc/view) | From "Criteria 1 and 4" folder (Dec 2026) |
 
 ## Criterion 8-3: Physical facilities
 
@@ -67,6 +67,11 @@ The same data is in `data/evidence_map.csv`.
 | E8-3.7 | Canteen / cafeteria details + photos | MISSING - to collect | — | — |  |
 | E8-3.8 | Washrooms by floor and gender + cleaning schedule | MISSING - to collect | — | — |  |
 | E8-3.9 | Prayer rooms (male/female) + photos | MISSING - to collect | — | — |  |
+| E8-3.14 | DIU Maintenance Policy: routine/corrective/emergency maintenance, breakdown & replacement procedure, maintenance staff list with education | Available | [E8-3.14 - DIU Maintenance Policy (with maintenance staff list).pdf](evidence/8-3_Physical_Facilities/E8-3.14%20-%20DIU%20Maintenance%20Policy%20%28with%20maintenance%20staff%20list%29.pdf) | [open](https://drive.google.com/file/d/1E5ufHyJ5WHuGNA5XtgJD0EJUlzybu4Ql/view) | From "Criteria 1 and 4" folder (Dec 2026) |
+| E8-3.15 | Policy for an accessible and inclusive campus | Available | [E8-3.15 - Policy for an Accessible and Inclusive Campus.pdf](evidence/8-3_Physical_Facilities/E8-3.15%20-%20Policy%20for%20an%20Accessible%20and%20Inclusive%20Campus.pdf) | [open](https://drive.google.com/file/d/1ggHS-05SlAv9Z65xc5onmfyPHt2IKe9G/view) | From "Criteria 1 and 4" folder (Dec 2026) |
+| E8-3.16 | DIU short summary: 30+ acres, 440 classrooms, 157 labs, canteens, halls | Available | [E8-3.16 - DIU Short Summary (campus, canteens, halls, labs).pdf](evidence/8-3_Physical_Facilities/E8-3.16%20-%20DIU%20Short%20Summary%20%28campus%2C%20canteens%2C%20halls%2C%20labs%29.pdf) | [open](https://drive.google.com/file/d/1vmGOc7igQIqBxj7H_zLhT56Di3leZnrV/view) | From "Criteria 1 and 4" folder (Dec 2026) |
+| E8-3.17 | Background Information of DIU (signed, 7 June 2026) | Available | [E8-3.17 - Background Information of DIU, v1.0, 7 June 2026 (signed).pdf](evidence/8-3_Physical_Facilities/E8-3.17%20-%20Background%20Information%20of%20DIU%2C%20v1.0%2C%207%20June%202026%20%28signed%29.pdf) | [open](https://drive.google.com/file/d/1eg2qxLUad3iMBypxmcS2d4P87XLgbtlI/view) | From "Criteria 1 and 4" folder (Dec 2026) |
+| E8-3.18 | DIU Organogram 2026 (signed) | Available | [E8-3.18 - DIU Organogram 2026.jpg](evidence/8-3_Physical_Facilities/E8-3.18%20-%20DIU%20Organogram%202026.jpg) | [open](https://drive.google.com/file/d/1QJO-YdvddDgQkKXLf28lmdVfjExFoPCA/view) | From "Criteria 1 and 4" folder (Dec 2026) |
 
 ## Criterion 8-4: Labs, IT, software
 
@@ -86,6 +91,8 @@ The same data is in `data/evidence_map.csv`.
 | E8-4.8c | Lab development 2026 - approvals, work orders, delivery, GRN | Available | [03 - 5.5.1 Lab Development 2026 - Requisitions, Approvals, Quotations, Work Orders and Delivery Records.pdf](evidence/8-4_Labs_IT/E8-4.8c%20-%2003%20-%205.5.1%20Lab%20Development%202026%20-%20Requisitions%2C%20Approvals%2C%20Quotations%2C%20Work%20Orders%20and%20Delivery%20Records.pdf) | [open](https://drive.google.com/file/d/1RpZNNsT3G8l8JJextKmJEB3JwJl4NuQS/view?usp=drivesdk) | Also E8-4.7, E8-4.10 |
 | E8-4.8d | Lab development - complete original records (88 pp) | Available | *NOT IN REPO (over 10 MB; Drive only)* | [open](https://drive.google.com/file/d/1piqBcDVCtw6yYjmiDpsqbKKdKv0gI8Yz/view?usp=drivesdk) | 42.7 MB |
 | E8-4.9 | Campus network traffic reports & Wi-Fi notice | Partial | [01 - 5.6 Campus Network Traffic Reports and Wi-Fi Notice.pdf](evidence/8-4_Labs_IT/E8-4.9%20-%2001%20-%205.6%20Campus%20Network%20Traffic%20Reports%20and%20Wi-Fi%20Notice.pdf) | [open](https://drive.google.com/file/d/1kZ6fCLe-2d3m3zyOBPJ8OkHsWaOBMAhK/view?usp=drivesdk) | Scanned; total bandwidth not stated in SAR |
+| E8-4.12 | Computer Lab Usage Policy and Procedure (IT Section, 2021): damaged-equipment reporting, software installation, lab safety | Available | [E8-4.12 - Computer Lab Usage Policy and Procedure (IT Section).pdf](evidence/8-4_Labs_IT/E8-4.12%20-%20Computer%20Lab%20Usage%20Policy%20and%20Procedure%20%28IT%20Section%29.pdf) | [open](https://drive.google.com/file/d/1QWtFduwHMrwxnEHhYHGWSseirIkQYiwl/view) | From "Criteria 1 and 4" folder (Dec 2026) |
+| E8-4.13 | Purchase and Procurement Policy and procedures (committee memo 26 Jun 2025) | Available | [E8-4.13 - Purchase and Procurement Policy and Procedures.pdf](evidence/8-4_Labs_IT/E8-4.13%20-%20Purchase%20and%20Procurement%20Policy%20and%20Procedures.pdf) | [open](https://drive.google.com/file/d/1MIv683ZgDIp-70Vakz_DS6IOOQlurxbw/view) | From "Criteria 1 and 4" folder (Dec 2026) |
 
 ## Criterion 8-5: Finance & budgetary control
 
