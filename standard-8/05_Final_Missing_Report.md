@@ -22,15 +22,15 @@
 
 ## A. Missing documents (7): nothing exists yet
 
-| # | Missing document | BAC ref | Who to ask |
-|---|---|---|---|
-| 1 | Free-space details: total floor area, washrooms (faculty/staff, male/female students), common room, free space, with photos | 8.1 (iii) | Planning & Development / Admin |
-| 2 | Library weeding & maintenance policy | 8.2 (ii) | Library |
-| 3 | Library staff list with qualifications | 8.2 (iii) | Library |
-| 4 | Facility maintenance staff list with qualifications | 8.3 (iii) | Admin / Maintenance |
-| 5 | Lab manuals for each lab course | 8.4 (ii) | Course teachers / lab-in-charge |
-| 6 | Lab maintenance policy | 8.4 (vi) | Lab Development Committee |
-| 7 | DIU financial policy document | 8.5 (i) | F&A |
+| # | Missing document | BAC ref | Action needed / what to present | Who to ask |
+|---|---|---|---|---|
+| 1 | Free-space details: total floor area, washrooms (faculty/staff, male/female students), common room, free space, with photos | 8.1 (iii) | Survey the ICE floors and present: (a) a table of total floor area by use; (b) washroom count by floor and user group (faculty/staff, male students, female students); (c) common rooms and free/open spaces with size and capacity; (d) labelled photos of each, signed by Admin. | Planning & Development / Admin |
+| 2 | Library weeding & maintenance policy | 8.2 (ii) | Collect the approved DIU Library collection-development and weeding policy. If none exists, the Librarian drafts one (selection, weeding criteria, frequency, disposal, maintenance of resources) and gets it approved by the Library Committee. Present the policy and the approval memo. | Library |
+| 3 | Library staff list with qualifications | 8.2 (iii) | Present a signed table of all library staff: name, designation, highest qualification (e.g. MLIS), training, years of experience and duty area. Attach the organogram. | Library |
+| 4 | Facility maintenance staff list with qualifications | 8.3 (iii) | Present a signed table of the maintenance team (electrical, AC, plumbing, cleaning, security): name, designation, qualification/trade certificate, experience and area covered. Attach the maintenance organogram. | Admin / Maintenance |
+| 5 | Lab manuals for each lab course | 8.4 (ii) | Each course teacher submits the lab manual (objectives, CO mapping, experiment list, procedure, safety notes, report format) for every lab course. That is 15 manuals for Fall 2026 (use the "Lab courses" Drive folder). Present the manuals and an index table. | Course teachers / lab-in-charge |
+| 6 | Lab maintenance policy | 8.4 (vi) | Draft a 1–2 page Lab Maintenance, Repair & Replacement Policy from the existing practice: annual review, breakdown reporting, repair timeline, 5-year replacement cycle, requisition → assessment → approval → procurement → GRN. Approve it in a department meeting and get the Dean's endorsement. Present the policy, minutes and approval. | Lab Development Committee |
+| 7 | DIU financial policy document | 8.5 (i) | Collect the DIU Financial Policy / Financial Rules / Accounts Manual approved by the Finance Committee or BoT. Present the policy plus the resolution extract that approved it. | F&A |
 
 ## B. Partial documents (9): exist, but need these additions
 
