@@ -39,6 +39,7 @@ The same data is in `data/evidence_map.csv`.
 | E8-2.8 | Koha usage report for ICE students (Table 5.1.2) | MISSING - to collect | — | — |  |
 | E8-2.9 | Book Selection Committee, librarian empowerment, purchase committees, library budgets | Available | [02 - 5.1.2 Book Selection Committee, Librarian Financial Empowerment, Purchase Committees and Library Budgets.pdf](evidence/8-2_Library/E8-2.9%20-%2002%20-%205.1.2%20Book%20Selection%20Committee%2C%20Librarian%20Financial%20Empowerment%2C%20Purchase%20Committees%20and%20Library%20Budgets.pdf) | [open](https://drive.google.com/file/d/1JnpQfc92tA7w4k0UQ6IF4oC-Bx-SaijB/view?usp=drivesdk) | Also E8-2.10 |
 | E8-2.11 | Policy on weeding and maintenance of library services (v1.0, 24 Dec 2024) | Available | [E8-2.11 - Policy on Weeding and Maintenance of Library Services (24 Dec 2024).pdf](evidence/8-2_Library/E8-2.11%20-%20Policy%20on%20Weeding%20and%20Maintenance%20of%20Library%20Services%20%2824%20Dec%202024%29.pdf) | [open](https://drive.google.com/file/d/1k0V53PgtH-9C4q9sVvlrMu8MPTFLf7Lc/view) | From "Criteria 1 and 4" folder (Dec 2026) |
+| E8-2.12 | Library staff list: Library core team member (8.2 iii) | Available | Library core team member.pdf (kept in the local evidence folder; not yet uploaded to this repo) | - | Received 13 Dec 2026 |
 
 ## Criterion 8-3: Physical facilities
 

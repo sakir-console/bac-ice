@@ -12,19 +12,17 @@
 | Criterion | Weight | Items | Have | Partial | Missing |
 |---|:-:|:-:|:-:|:-:|:-:|
 | 8.1 Enrolment vs capacity | 5 | 5 | 2 | 3 | 0 |
-| 8.2 Library | 3 | 3 | 2 | 0 | 1 |
+| 8.2 Library | 3 | 3 | 3 | 0 | 0 |
 | 8.3 Physical facilities | 4 | 4 | 3 | 1 | 0 |
 | 8.4 Labs, IT & software | 6 | 7 | 2 | 5 | 0 |
 | 8.5 Finance & budgetary control | 2 | 2 | 2 | 0 | 0 |
-| **Total** | **20** | **21** | **11 (52%)** | **9 (43%)** | **1 (5%)** |
+| **Total** | **20** | **21** | **12 (57%)** | **9 (43%)** | **0** |
 
 ---
 
-## A. Missing documents (1): nothing in the evidence folder yet
+## A. Missing documents: none
 
-| # | Missing document | BAC ref | Action needed / what to present | Who to ask |
-|---|---|---|---|---|
-| 1 | Library staff list with qualifications | 8.2 (iii) | Present a signed table of all library staff: name, designation, highest qualification (e.g. MLIS), training, years of experience and duty area. Attach the library organogram. | Library |
+Every required item now has at least some evidence. The library staff list with qualifications, 8.2 (iii), was received as "Library core team member.pdf" (13 Dec 2026).
 
 ## B. Partial documents (9): exist, but need these additions
 
