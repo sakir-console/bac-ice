@@ -22,7 +22,7 @@
 
 ## A. Missing documents: none
 
-Every required item now has at least some evidence. The library staff list with qualifications, 8.2 (iii), was received as "Library core team member.pdf" (13 Dec 2026).
+Every required item now has at least some evidence. The library staff list with qualifications, 8.2 (iii), was received on 13 Dec 2026: `E8-2.12` (signed by the Librarian; 11 staff with qualifications and appointment dates) and the library organogram `E8-2.13`.
 
 ## B. Partial documents (9): exist, but need these additions
 
