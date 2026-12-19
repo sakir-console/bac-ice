@@ -3,7 +3,7 @@
 **Program:** B.Sc. in ICE, Daffodil International University
 **Checked against:** BAC Accreditation Manual v2 (June 2025), §3.8 Documentation & Evidence (21 items)
 **Sources checked:** "BAETE Work (3,5 - SAM)" (695 items), "Standard 08 - Facilities and Resources" (15 files), "Criteria 1 and 4" and "Criteria 2 update" (Dec 2026) Drive folders, "Lab courses" Drive folder (lab manuals, 13 Dec 2026)
-**Date:** 13 December 2026 (updated)
+**Date:** 19 December 2026 (updated)
 
 ---
 
@@ -28,9 +28,9 @@ Every required item now has at least some evidence. The library staff list with 
 
 | # | Item | BAC ref | What to add |
 |---|---|---|---|
-| 1 | Free space: floor area, washrooms, common room | 8.1 (iii) | Campus area (30 acres) and sports fields are documented. Still needed: ICE floor area, washroom count by user group and gender, common room and free space, with photos. |
-| 2 | Facilities and equipment for faculty and staff | 8.1 (iv) | Faculty rooms, office equipment, printers, faculty PCs |
-| 3 | Floor plans and space allocation | 8.1 (v) | ICE floor drawings with an academic / administrative area table |
+| 1 | Free space: floor area, washrooms, common room | 8.1 (iii) | Campus area (30 acres) and sports fields are documented; academic floor area (7,216 sq ft) is in the draft floor plan `E8-1.5`. Still needed: administrative and common floor area, washroom count by user group and gender, common room and free space, with photos. |
+| 2 | Facilities and equipment for faculty and staff | 8.1 (iv) | Faculty rooms 406 and 408 identified (`E8-1.5`). Still needed: full faculty room list with sizes, office equipment, printers, faculty PCs |
+| 3 | Floor plans and space allocation | 8.1 (v) | Draft floor plans done (`E8-1.5`): Building 1 floors 2–4, Building 2 floor 4, corridor on east side, area table. Still needed: building names, lab order on floors 2–3, sizes of rooms 406, 408, washrooms and Head's/department office, signature by Planning & Development |
 | 4 | Availability of facilities and services | 8.3 (i) | Canteens, halls, medical, fire safety and accessibility policy are documented. Still needed: washrooms, prayer rooms and the ICE department office (details + photos). |
 | 5 | Labs, equipment, software | 8.4 (i) | Software/hardware requirement lists exist for ICE 1348, ICE 3144 (ML) and ICE 4156 only (`E8-4.19`). Still needed: software list for the other labs; Capstone Lab 202 inventory |
 | 5a | Lab manuals | 8.4 (ii) | 12 of 15 Fall 2026 lab courses have manuals (`evidence/8-4_Labs_IT/E8-4.19_Lab_Manuals/`). Still needed: PHY 1022 Physics Lab, ICE 2146 DSA Lab, ICE 3244 DBMS Lab. The ML Lab manual says ICE 3146 (course is ICE 3144); DSP Lab has 8 separate sheets; add an index of all 15 manuals |
